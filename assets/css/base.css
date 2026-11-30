@@ -567,42 +567,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .reveal {
   opacity: 0;
-  translate: 0 34px;
-  filter: blur(5px);
+  transform: translateY(26px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+  transition-delay: var(--d, 0ms);
 }
 .reveal.is-in {
-  animation: revealIn .95s cubic-bezier(.22, 1, .36, 1) var(--d, 0ms) forwards;
-}
-.reveal.is-in h2 {
-  animation: headingIn .95s cubic-bezier(.22, 1, .36, 1) .04s both;
-}
-@keyframes revealIn {
-  from { opacity: 0; translate: var(--rx, 0px) 34px; filter: blur(5px); }
-  to { opacity: 1; translate: 0 0; filter: blur(0); }
-}
-@keyframes headingIn {
-  from { opacity: 0; translate: var(--hx, 0px) 34px; scale: .985; filter: blur(4px); }
-  to { opacity: 1; translate: 0 0; scale: 1; filter: blur(0); }
-}
-
-@media (max-width: 700px) {
-  .reveal { translate: 0 22px; filter: none; }
-  .reveal.is-in { animation-name: revealInMobile; animation-duration: .8s; }
-  .reveal.is-in h2 { animation-name: headingInMobile; animation-duration: .8s; }
-  @keyframes revealInMobile {
-    from { opacity: 0; translate: 0 22px; }
-    to { opacity: 1; translate: 0 0; }
-  }
-  @keyframes headingInMobile {
-    from { opacity: 0; translate: 0 18px; scale: .99; }
-    to { opacity: 1; translate: 0 0; scale: 1; }
-  }
+  opacity: 1;
+  transform: translateY(0);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .benefits .benefit.reveal,
-  .calm .promise.reveal,
-  .pricing .price-card.reveal { animation-delay: 0ms !important; }
   [data-text-parallax] { will-change: transform; }
 }
 
@@ -709,7 +683,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     transition-duration: .001ms !important;
     scroll-behavior: auto !important;
   }
-  .reveal { opacity: 1; translate: none; filter: none; animation: none !important; }
+  .reveal { opacity: 1; translate: none; transform: none; filter: none; animation: none !important; }
   .brand-mark { animation: none; }
 }
 /* ---------- preloader ---------- */

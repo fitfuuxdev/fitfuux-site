@@ -105,66 +105,39 @@
   .hero-meta,
   .hero-scroll,
   .hero-side-note {
-  font-family: var(--font-cond); animation: heroIn .85s var(--ease) both; }
-  .hero .eyebrow { animation-delay: .04s; }
-  .hero-line:nth-child(1) { animation: heroLineIn .9s var(--ease) .16s both; }
-  .hero-line:nth-child(2) { animation: heroLineIn .9s var(--ease) .34s both; }
-  .hero-lead { animation-delay: .6s; }
-  .hero-actions { animation-delay: .74s; }
-  .hero-meta { animation-delay: .88s; }
-  .hero-scroll {
-  font-family: var(--font-cond); animation-delay: 1.02s; }
-  .hero-side-note { animation-delay: 1.12s; }
+    animation: heroIn .7s var(--ease) both;
+  }
+  .hero .eyebrow { animation-delay: .08s; }
+  .hero-line:nth-child(1) { animation: heroLineIn .7s var(--ease) .16s both; }
+  .hero-line:nth-child(2) { animation: heroLineIn .7s var(--ease) .24s both; }
+  .hero-lead { animation-delay: .32s; }
+  .hero-actions { animation-delay: .4s; }
+  .hero-meta { animation-delay: .48s; }
+  .hero-scroll { animation-delay: .56s; }
+  .hero-side-note { animation-delay: .64s; }
   .page-hero .eyebrow,
   .page-hero h1,
   .page-hero .lead,
-  .page-hero__aside { animation: heroIn .85s var(--ease) both; }
-  .page-hero .eyebrow { animation-delay: .04s; }
-  .page-hero h1 { animation-delay: .12s; animation-name: pageTitleIn; }
-  .page-hero .lead { animation-delay: .3s; }
-  .page-hero__aside { animation-delay: .4s; }
+  .page-hero__aside { animation: heroIn .7s var(--ease) both; }
+  .page-hero .eyebrow { animation-delay: .08s; }
+  .page-hero h1 { animation-delay: .16s; animation-name: pageTitleIn; }
+  .page-hero .lead { animation-delay: .24s; }
+  .page-hero__aside { animation-delay: .32s; }
 }
 @keyframes pageTitleIn {
-  from { opacity: 0; transform: translateY(30px) scale(.985); filter: blur(5px); }
-  to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 @keyframes heroIn {
-  from { opacity: 0; transform: translateY(18px); filter: blur(4px); }
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 @keyframes heroLineIn {
-  from { opacity: 0; transform: translateY(32px); filter: blur(7px); }
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 @keyframes heroMediaIn {
   from { opacity: .55; transform: scale(1.05); }
-  to { opacity: 1; transform: scale(1); }
-}
-@media (max-width: 700px) and (prefers-reduced-motion: no-preference) {
-  .hero .eyebrow,
-  .hero-lead,
-  .hero-actions,
-  .hero-meta,
-  .hero-scroll,
-  .hero-side-note,
-  .page-hero .eyebrow,
-  .page-hero h1,
-  .page-hero .lead,
-  .page-hero__aside { animation-name: heroInMobile; animation-duration: .7s; }
-  .hero-line:nth-child(1),
-  .hero-line:nth-child(2) { animation-name: heroLineInMobile; animation-duration: .7s; }
-  .hero-media { animation-name: heroMediaInMobile; animation-duration: .8s; }
-}
-@keyframes heroInMobile {
-  from { opacity: 0; transform: translateY(12px); filter: blur(3px); }
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
-}
-@keyframes heroLineInMobile {
-  from { opacity: 0; transform: translateY(14px); filter: blur(3px); }
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
-}
-@keyframes heroMediaInMobile {
-  from { opacity: .7; transform: scale(1.02); }
   to { opacity: 1; transform: scale(1); }
 }
 .hero-lead {
